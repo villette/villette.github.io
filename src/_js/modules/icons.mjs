@@ -1,6 +1,8 @@
 import { dom, library } from '@fortawesome/fontawesome-svg-core';
 import { faFlag } from '@fortawesome/free-regular-svg-icons';
 import {
+  faEnvelope,
+  faPhone,
   faCertificate,
   faCode,
   faTerminal,
@@ -23,6 +25,8 @@ import {
 
 export default () => {
   library.add(
+    faEnvelope,
+    faPhone,
     faFlag,
     faCertificate,
     faCode,
