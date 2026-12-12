@@ -12,9 +12,8 @@
     "contact": "Contact"
   },
   "about": {
-    "informations": "11 Batoum Gardens · W6 7QB Londres, ROYAUME UNI · +44 7846 671981 ·",
     "contact": "Contactez-moi",
-    "introduction": "L'expérience que j'ai accumulée en près de 15 ans de présence sur le web m'a permis de devenir spécialiste PHP et Drupal. Mon expertise me permet d'utiliser leurs fonctionnalités afin de développer des sites fiables et perennes.",
+    "introduction": "L'expérience que j'ai accumulée en plus de 15 ans de présence sur le web m'a permis de devenir spécialiste PHP et Drupal. Mon expertise me permet d'utiliser leurs fonctionnalités afin de développer des sites fiables et perennes.",
     "resume": {
       "url": "/docs/CV%20Pierre%20Villette%20FR.pdf",
       "label": "Télécharger mon CV en PDF"

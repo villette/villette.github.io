@@ -12,9 +12,8 @@
     "contact": "Contact"
   },
   "about": {
-    "informations": "11 Batoum Gardens · W6 7QB London, UNITED KINGDOM · +44 7846 671981 ·",
     "contact": "Contact me",
-    "introduction": "I am a PHP Software Engineer with nearly 15 years of experience. My expertise resides in leveraging PHP and Drupal features to build robust and durable websites.",
+    "introduction": "I am a PHP Software Engineer with more than 15 years of experience. My expertise resides in leveraging PHP and Drupal features to build robust and durable websites.",
     "resume": {
       "url": "/docs/CV%20Pierre%20Villette%20EN.pdf",
       "label": "Download resume as PDF"
